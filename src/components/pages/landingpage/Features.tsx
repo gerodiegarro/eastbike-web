@@ -8,8 +8,8 @@ const features = [
     },
     {
         icon: Cog,
-        title: "Direktimport",
-        text: "Kein Händler, kein Markenzuschlag. Wir importieren direkt aus Asien und geben die Ersparnis weiter.",
+        title: "Import",
+        text: "Enge zusammenarbeit mit den Händlern, gute Preise und die Garantie bekommt ihr direkt über uns gestellt :)",
     },
     {
         icon: MessagesSquare,
