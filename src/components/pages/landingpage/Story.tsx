@@ -30,7 +30,7 @@ export const Story = () => {
 
                         <div className="mt-8 space-y-5 text-base text-muted-foreground leading-relaxed">
                             <p>
-                                Wir sind Gero und Malte — zwei Rennradfahrer aus Deutschland,
+                                Wir sind Gero, Tymek und Malte — Drei Rennradfahrer aus Deutschland,
                                 die irgendwann die Nase voll hatten. Volle Nase von Rädern, die
                                 4.000€ kosten, aber nur 800€ wert sind.
                             </p>
