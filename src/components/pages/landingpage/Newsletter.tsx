@@ -33,13 +33,14 @@ export const Newsletter = () => {
                     {/* left */}
                     <div>
                         <p className="eyebrow text-background/50 mb-6">— Pre-Launch</p>
-                        <h2 className="font-serif text-4xl md:text-5xl lg:text-[3.5rem] leading-[1.05] tracking-tight">
-                            Sei der <em className="text-accent-brand">Erste,</em><br />
-                            der es erfährt.
+                        <h2 className="font-serif text-[clamp(2rem,5vw,4rem)] leading-none">
+                            WERDE EINER<br />
+                            <span className="text-accent-brand">DER ERSTEN.</span>
                         </h2>
                         <p className="mt-6 text-base text-background/55 leading-relaxed max-w-sm">
-                            Exklusiver Zugang zum Konfigurator und ein Pre-Launch-Angebot
-                            für unsere ersten 100 Kunden.
+                            Wir starten 2026. Trag dich ein und bekomm als Erster Zugang
+                            zu unserem Sortiment — inklusive Einführungspreisen für
+                            die ersten 100 Kunden.
                         </p>
                     </div>
 

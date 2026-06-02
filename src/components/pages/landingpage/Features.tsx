@@ -3,23 +3,23 @@ import { Settings2, Cog, MessagesSquare, Award } from "lucide-react";
 const features = [
     {
         icon: Settings2,
-        title: "Bike-Konfigurator",
-        text: "Stelle dein Rad aus über 24 Komponenten zusammen — live, visuell, in Echtzeit.",
+        title: "Kuratierte Auswahl",
+        text: "Wir wählen nur Räder und Komponenten aus, die wir selbst gefahren und für gut befunden haben.",
     },
     {
         icon: Cog,
-        title: "Premium-Komponenten",
-        text: "Shimano Dura-Ace, SRAM Red, Carbon-Laufräder. Nur das, was wir selbst fahren.",
+        title: "Direktimport",
+        text: "Kein Händler, kein Markenzuschlag. Wir importieren direkt aus Asien und geben die Ersparnis weiter.",
     },
     {
         icon: MessagesSquare,
-        title: "Expertenberatung",
-        text: "Direkter Kontakt zu erfahrenen Fahrern und Mechanikern — vor und nach dem Kauf.",
+        title: "Persönliche Beratung",
+        text: "Ihr schreibt uns — zwei echte Rennradfahrer antworten. Ehrlich, ohne Verkaufsdruck.",
     },
     {
         icon: Award,
-        title: "Exklusive Rennräder",
-        text: "Limitierte Editionen und handgefertigte Rahmen, die du nirgends sonst findest.",
+        title: "Geprüfte Qualität",
+        text: "Profi-Rahmen aus denselben Fabriken wie die großen Marken — nur ohne den dreifachen Aufpreis.",
     },
 ];
 
@@ -30,13 +30,13 @@ export const Features = () => {
 
                 <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-6 mb-16">
                     <div>
-                        <p className="eyebrow text-muted-foreground mb-5">— Kommende Features</p>
+                        <p className="eyebrow text-muted-foreground mb-5">— Was wir bieten</p>
                         <h2 className="font-serif text-[clamp(2.5rem,5vw,4.5rem)] leading-none text-foreground">
-                            WAS DICH <span className="text-accent-brand">ERWARTET.</span>
+                            WIE WIR ES <span className="text-accent-brand">MACHEN.</span>
                         </h2>
                     </div>
                     <p className="text-sm text-muted-foreground md:max-w-xs">
-                        Alles in Entwicklung — in 2026 verfügbar.
+                        Unser Ansatz ist simpel: weniger Zwischenhändler, mehr Fahrrad.
                     </p>
                 </div>
 

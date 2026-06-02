@@ -24,28 +24,29 @@ export const Story = () => {
 
                     <div className="order-1 md:order-2 md:pt-8">
                         <h2 className="font-serif text-[clamp(2.5rem,5vw,4.5rem)] leading-none text-foreground">
-                            EINE NEUE SPRACHE<br />
-                            <span className="text-accent-brand">FÜR DAS RENNRAD.</span>
+                            WARUM ZAHLEN,<br />
+                            <span className="text-accent-brand">WAS ES NICHT WERT IST?</span>
                         </h2>
 
                         <div className="mt-8 space-y-5 text-base text-muted-foreground leading-relaxed">
                             <p>
-                                Wir sind ein kleines Team aus Ingenieuren, Mechanikern und
-                                Fahrern. Unsere Werkstatt ist unser Studio — jeder Rahmen, den
-                                wir auswählen, ist Ausdruck einer kompromisslosen Haltung.
+                                Wir sind Gero und Tobias — zwei Rennradfahrer aus Deutschland,
+                                die irgendwann die Nase voll hatten. Volle Nase von Rädern, die
+                                4.000€ kosten, aber nur 800€ wert sind.
                             </p>
                             <p>
-                                Aus dieser Haltung entsteht eine Plattform, die das Rennrad
-                                nicht als Produkt, sondern als persönliches Werkzeug versteht.
-                                Konfigurierbar bis ins Detail. Gefertigt mit Sorgfalt.
+                                Also sind wir direkt zur Quelle gegangen. Asiatische Hersteller
+                                bauen seit Jahren Rahmen und Komponenten in Profi-Qualität —
+                                die meisten europäischen Marken kaufen dort ein und verkaufen
+                                mit dreifachem Aufschlag weiter. Wir nicht.
                             </p>
                         </div>
 
                         <div className="mt-12 grid grid-cols-3 gap-8 pt-10 border-t border-border">
                             {[
-                                { value: "01", label: "Werkstatt" },
-                                { value: "24+", label: "Komponenten" },
-                                { value: "∞", label: "Varianten" },
+                                { value: "2", label: "Gründer" },
+                                { value: "−60%", label: "Günstiger" },
+                                { value: "100%", label: "Qualität" },
                             ].map(({ value, label }) => (
                                 <div key={label}>
                                     <div className="font-serif text-5xl text-foreground leading-none">{value}</div>

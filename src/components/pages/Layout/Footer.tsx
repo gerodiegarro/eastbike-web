@@ -8,8 +8,8 @@ export const Footer = () => {
                     <div>
                         <div className="font-serif text-2xl text-foreground mb-3">EastBike</div>
                         <p className="text-sm text-muted-foreground leading-relaxed max-w-xs">
-                            Die Plattform für Rennradfahrer, die mehr erwarten
-                            als Standardlösungen.
+                            Premium-Rennräder aus Asien, direkt nach Deutschland —
+                            ohne Markenzuschlag, ohne Kompromisse bei der Qualität.
                         </p>
                     </div>
                     <div className="flex flex-col gap-2">

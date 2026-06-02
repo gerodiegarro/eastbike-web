@@ -21,12 +21,13 @@ export const Hero = () => {
                             Coming 2026 — Pre-Launch
                         </p>
                         <h1 className="font-serif text-[clamp(4rem,10vw,9rem)] leading-none text-foreground animate-fade-up delay-100">
-                            PERFORMANCE TRIFFT<br />
-                            <span className="text-accent-brand">INDIVIDUALITÄT.</span>
+                            PREMIUM RÄDER.<br />
+                            <span className="text-accent-brand">FAIRE PREISE.</span>
                         </h1>
                         <p className="mt-8 max-w-lg text-base md:text-lg text-muted-foreground leading-relaxed animate-fade-up delay-200">
-                            Die Plattform für Rennradfahrer, die mehr erwarten als Standardlösungen —
-                            konfiguriert, gefertigt und kuratiert bis ins letzte Detail.
+                            Wir sind zwei Rennradfahrer, die genug davon hatten, für Top-Qualität
+                            überteuerte Preise zu zahlen. EastBike bringt die besten Räder aus Asien
+                            direkt nach Deutschland — ohne den Aufpreis.
                         </p>
                         <div className="mt-10 flex flex-wrap gap-3 animate-fade-up delay-300">
                             <a
@@ -46,9 +47,9 @@ export const Hero = () => {
                     </div>
                 </div>
 
-                <div className="hidden md:grid grid-cols-3 border-t border-accent-brand py-6 text-[11px] tracking-[0.18em] uppercase text-accent-brand animate-fade-up delay-500">
-                    <span>Handcrafted in Europe</span>
-                    <span className="text-center">N° 01 — The Manifesto</span>
+                    <div className="hidden md:grid grid-cols-3 border-t border-accent-brand py-6 text-[11px] tracking-[0.18em] uppercase text-accent-brand animate-fade-up delay-500">
+                    <span>Direkt aus Asien</span>
+                    <span className="text-center">Keine Zwischenhändler</span>
                     <span className="text-right">Scroll ↓</span>
                 </div>
             </div>

@@ -1,9 +1,9 @@
 const pillars = [
-    { n: "01", title: "Individualisierung", text: "Jedes Rad ist ein Einzelstück — vom Rahmen bis zur Reifenwahl." },
-    { n: "02", title: "Qualität", text: "Wir verbauen ausschließlich Komponenten, denen wir selbst vertrauen." },
-    { n: "03", title: "Nachhaltigkeit", text: "Langlebige Materialien, lokale Fertigung, transparente Lieferkette." },
-    { n: "04", title: "Expertenberatung", text: "Persönliche Beratung von Fahrern, die wissen, worauf es ankommt." },
-    { n: "05", title: "Leidenschaft", text: "Wir bauen, was wir selbst fahren wollen. Nichts weniger." },
+    { n: "01", title: "Faire Preise", text: "Keine Zwischenhändler, kein Markenzuschlag — direkt vom Hersteller zu dir." },
+    { n: "02", title: "Echte Qualität", text: "Wir testen jedes Rad selbst. Wenn wir es nicht fahren würden, verkaufen wir es nicht." },
+    { n: "03", title: "Direktimport", text: "Wir sourcen direkt aus Asien — dort, wo die meisten Profi-Rahmen ohnehin gebaut werden." },
+    { n: "04", title: "Beratung", text: "Ihr schreibt uns einfach. Wir sind Fahrer, keine Verkäufer." },
+    { n: "05", title: "Leidenschaft", text: "EastBike ist entstanden, weil wir selbst günstigere Räder gesucht und nicht gefunden haben." },
 ];
 
 export const Mission = () => {
@@ -15,13 +15,13 @@ export const Mission = () => {
                     <div>
                         <p className="eyebrow text-muted-foreground mb-6">— Unsere Mission</p>
                         <h2 className="font-serif text-[clamp(2.5rem,5vw,4.5rem)] leading-none text-foreground">
-                            FÜNF PRINZIPIEN.<br />
-                            <span className="text-accent-brand">EIN STANDARD.</span>
+                            GUTE RÄDER.<br />
+                            <span className="text-accent-brand">FÜR JEDEN.</span>
                         </h2>
                     </div>
                     <p className="text-base text-muted-foreground leading-relaxed md:max-w-sm md:ml-auto">
-                        Wir verstehen das Rennrad als die intimste aller Maschinen —
-                        eine Erweiterung des Körpers. Unsere Arbeit folgt klaren Werten, nicht Trends.
+                        Rennräder sind zu teuer — das ist keine Meinung, das ist Fakt.
+                        Wir wollen das ändern, indem wir den direkten Weg gehen.
                     </p>
                 </div>
 
