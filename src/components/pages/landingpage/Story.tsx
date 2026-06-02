@@ -1,6 +1,6 @@
 export const Story = () => {
     return (
-        <section id="story" className=" py-24 md:py-36">
+        <section id="story" className=" py-24 md:py-36 bg-white">
             <div className="mx-auto max-w-[1400px] px-6 md:px-12">
 
                 <p className="eyebrow text-muted-foreground mb-16">— Wer wir sind</p>
@@ -10,7 +10,7 @@ export const Story = () => {
                     <div className="order-2 md:order-1">
                         <div className="">
                             <img
-                                src="/winspace/m6/chamelonwhite.png"
+                                src="/winspace/m6/bike_frostwhite.webp"
                                 alt="Carbon-Rennrad-Rahmen Detail"
                                 className="w-full h-full object-cover"
                                 loading="lazy"
@@ -30,7 +30,7 @@ export const Story = () => {
 
                         <div className="mt-8 space-y-5 text-base text-muted-foreground leading-relaxed">
                             <p>
-                                Wir sind Gero und Tobias — zwei Rennradfahrer aus Deutschland,
+                                Wir sind Gero und Malte — zwei Rennradfahrer aus Deutschland,
                                 die irgendwann die Nase voll hatten. Volle Nase von Rädern, die
                                 4.000€ kosten, aber nur 800€ wert sind.
                             </p>
@@ -39,6 +39,12 @@ export const Story = () => {
                                 bauen seit Jahren Rahmen und Komponenten in Profi-Qualität —
                                 die meisten europäischen Marken kaufen dort ein und verkaufen
                                 mit dreifachem Aufschlag weiter. Wir nicht.
+                            </p>
+                            <p>
+                                Unser erster Partner ist <span className="text-foreground font-medium">Winspace</span> —
+                                ein chinesischer Hersteller, der Carbon-Rahmen und Laufräder in
+                                Profi-Qualität fertigt. Bekannt in der Szene, kaum bekannt im
+                                deutschen Handel. Das ändern wir.
                             </p>
                         </div>
 

@@ -35,7 +35,7 @@ export const Header = () => {
                         href="#top"
                         className="font-serif text-2xl leading-none text-foreground shrink-0 w-30"
                     >
-                        EASTBIKE
+                        EAST<span className="text-accent-brand">BIKE</span>
                     </a>
 
                     <div className="hidden md:flex items-center gap-6">

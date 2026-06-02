@@ -58,9 +58,9 @@
   --radius: 0.25rem;
 
   /* Clean light system */
-  --background: oklch(0.99 0.001 60);         /* near white, slight warmth */
+  --background: oklch(1 0 0);                 /* pure white */
   --foreground: oklch(0.12 0.005 40);         /* deep warm black */
-  --card: oklch(0.97 0.002 60);               /* very subtle off-white */
+  --card: oklch(0.98 0 0);                    /* near white for subtle section contrast */
   --card-foreground: oklch(0.12 0.005 40);
   --popover: oklch(0.99 0.001 60);
   --popover-foreground: oklch(0.12 0.005 40);
