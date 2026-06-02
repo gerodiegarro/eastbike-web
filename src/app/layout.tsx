@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { Bebas_Neue, Geist } from "next/font/google";
-import "../globals.css";
+import "./globals.css";
 import { Header } from "@/components/pages/Layout/Header";
 import { Footer } from "@/components/pages/Layout/Footer";
 
@@ -34,15 +34,9 @@ export default function RootLayout({
       className={`${bebasNeue.variable} ${geist.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col">
-        <header>
-          <Header />
-        </header>
-        <div>
-          {children}
-        </div>
-        <footer>
-          <Footer />
-        </footer>
+        <Header />
+        {children}
+        <Footer />
       </body>
     </html>
   );
