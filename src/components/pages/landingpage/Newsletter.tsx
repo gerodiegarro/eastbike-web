@@ -30,7 +30,7 @@ export const Newsletter = () => {
             <div className="mx-auto max-w-[1400px] px-6 md:px-12">
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-12 md:gap-20 items-center">
 
-                    {/* left */}
+                    
                     <div>
                         <p className="eyebrow text-background/50 mb-6">— Pre-Launch</p>
                         <h2 className="font-serif text-[clamp(2rem,5vw,4rem)] leading-none">
@@ -44,7 +44,7 @@ export const Newsletter = () => {
                         </p>
                     </div>
 
-                    {/* right — form */}
+                    
                     <div>
                         {submitted ? (
                             <div className="flex items-center gap-3 text-background">

@@ -3,7 +3,7 @@ export const Footer = () => {
         <footer className="bg-background border-t border-border">
             <div className="mx-auto max-w-[1400px] px-6 md:px-12">
 
-                {/* main footer row */}
+                
                 <div className="py-12 grid grid-cols-1 md:grid-cols-3 gap-8 items-start">
                     <div>
                         <div className="font-serif text-2xl text-foreground mb-3">EastBike</div>
@@ -32,7 +32,7 @@ export const Footer = () => {
                     </div>
                 </div>
 
-                {/* bottom bar */}
+                
                 <div className="border-t border-border py-5 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 text-[11px] tracking-[0.15em] uppercase text-muted-foreground">
                     <span>© {new Date().getFullYear()} EastBike — Pre-Launch</span>
                     <span>Handcrafted in Europe</span>
